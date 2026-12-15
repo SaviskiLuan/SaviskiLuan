@@ -1,6 +1,6 @@
 # Luan Saviski
 
-Estudante de Engenharia de Software na PUCPR, em Curitiba. Trabalho com dados e automação como aprendiz na Bosch e desenvolvo sistemas web, com foco em backend.
+Estudante de Engenharia de Software na PUCPR, em Curitiba. Fui aprendiz de Análise de Dados na Bosch e desenvolvo sistemas web, com foco em backend.
 
 
 ## Projetos
