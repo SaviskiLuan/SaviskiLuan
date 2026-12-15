@@ -2,7 +2,6 @@
 
 Estudante de Engenharia de Software na PUCPR, em Curitiba. Trabalho com dados e automação como aprendiz na Bosch e desenvolvo sistemas web, com foco em backend.
 
-Busco estágio ou vaga júnior em desenvolvimento backend.
 
 ## Projetos
 
@@ -18,10 +17,6 @@ Sistema de agendamento e gestão para barbearias, em produção na DG Barbearia,
 Sistema web de finanças pessoais, com contas, cartões, faturas, investimentos e painel mensal.
 - **Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e Firebase
 - [Código no GitHub](https://github.com/SaviskiLuan/financial-copilot)
-
-### [Futebol e economia](https://github.com/SaviskiLuan/futebol-e-economia)
-Análise de dados em equipe: a renda de um país influencia o resultado da sua seleção em Copas do Mundo?
-- **Tecnologias:** Python e Jupyter Notebook
 
 ## Tecnologias
 
